@@ -1,0 +1,27 @@
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+.wrangler/
+
+# Secrets & local workshop credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+workshop/connection.json
+workshop/*.local.json
+.dev.vars
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Private workshop files
+AGENTS.md
+workshop/
+connection.json
